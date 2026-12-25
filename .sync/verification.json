@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "branch": "26.3.0",
+  "upstream_repositories_verified": 22,
+  "files_verified": 3971,
+  "bytes_verified": 506798488,
+  "lfs_payloads_verified": 5
+}

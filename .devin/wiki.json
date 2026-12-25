@@ -1,0 +1,148 @@
+{
+  "repo_notes": [
+    {
+      "content": "This collection documents MindStudio 26.3.0 for Ascend developers. Cover all 22 imported tools in README.md order, using the Chinese and English guides available in each tool directory."
+    },
+    {
+      "content": "Prioritize use cases, prerequisites, quick starts, commands, APIs, outputs and troubleshooting. Cite actual documents. Do not invent code, dependencies or missing tools. External mentions are not evidence of imported directories."
+    },
+    {
+      "content": "Workflow groups are reading paths, not exclusive dependencies. Explain shared tools across scenarios where documented."
+    },
+    {
+      "content": "SOURCES.md and .sync/ record provenance and verification, not a synchronization engine. Do not dedicate pages to them, site maintenance, MkDocs, hooks or tests."
+    }
+  ],
+  "pages": [
+    {
+      "title": "MindStudio Full-Process Toolchain Overview",
+      "parent": null,
+      "purpose": "Introduce MindStudio 26.3.0 through training, inference and operator development. Start from README.md and every listed tool README. Give a complete tool map, selection advice and documented relationships."
+    },
+    {
+      "title": "Training Toolchain",
+      "parent": "MindStudio Full-Process Toolchain Overview",
+      "purpose": "Explain migration, precision debugging, performance analysis, memory and monitoring for training. Refer to the included guides for: mstt, msboost, msprobe, msprof, msprof-analyze, msmemscope, mspti, msmonitor."
+    },
+    {
+      "title": "Inference Toolchain",
+      "parent": "MindStudio Full-Process Toolchain Overview",
+      "purpose": "Explain inference verification, quantization, serving optimization and performance modeling. Refer to the included guides for: msit, msmodelslim, msserviceprofiler, msmodeling."
+    },
+    {
+      "title": "Operator Development Toolchain",
+      "parent": "MindStudio Full-Process Toolchain Overview",
+      "purpose": "Explain operator design, generation, launch, debugging, profiling and tuning. Refer to the included guides for: msot, mskpp, msopgen, mskl, mssanitizer, msdebug, msopprof, msopcom, msoptuner, mstx."
+    },
+    {
+      "title": "mstt",
+      "purpose": "Document the training tools suite from mstt/README.md and mstt/docs/. Explain the available migration, precision debugging, and performance troubleshooting workflows, quick-start paths, and how users move from a training symptom to the relevant specialized tool.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msit",
+      "purpose": "Document the inference tools suite from msit/README.md and msit/docs/. Explain inference development scenarios, model analysis and verification, prerequisites, quick-start workflows, and documented relationships with compression and performance tools.",
+      "parent": "Inference Toolchain"
+    },
+    {
+      "title": "msot",
+      "purpose": "Document the operator tools suite from msot/README.md and msot/docs/. Explain its entry points, prerequisites, development stages, and documented selection of operator design, generation, debugging, checking, and profiling tools.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msboost",
+      "purpose": "Document MindStudio Boost from msboost/README.md and msboost/docs/. Explain HostBound optimization, thread affinity and scheduling capabilities, installation, and supported training or inference usage based on the included guides.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msprobe",
+      "purpose": "Document precision debugging from msprobe/README.md and msprobe/docs/. Explain supported framework and training/inference scenarios, data collection, tensor comparison, anomaly localization, available visualization workflows, and how to choose a debugging procedure.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msprof",
+      "purpose": "Document performance data collection and parsing from msprof/README.md and msprof/docs/. Explain supported collection entry points, configuration, output data, troubleshooting, and the documented handoff to analysis tools in training and inference scenarios.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msprof-analyze",
+      "purpose": "Document performance analysis from msprof-analyze/README.md and msprof-analyze/docs/. Explain required input data, single-card and cluster analysis where supported, comparison workflows, reports, and how findings help locate performance bottlenecks.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msmemscope",
+      "purpose": "Document memory collection and analysis from msmemscope/README.md and msmemscope/docs/. Explain supported training/inference scenarios, leak analysis, memory comparison, monitoring, decomposition, inefficient-memory identification, APIs, and relevant examples where documented.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "mspti",
+      "purpose": "Document the Profiling Tools Interface from mspti/README.md and mspti/docs/. Explain its purpose, supported collection mechanisms, C and Python APIs, lifecycle and usage requirements, and documented integration with performance tooling.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msmonitor",
+      "purpose": "Document online monitoring and dynamic performance collection from msmonitor/README.md and msmonitor/docs/. Explain supported deployment and collection workflows, metrics and outputs, and documented use with profiling interfaces. Treat msmonitor as one tool, not as separate dyno and whl repositories.",
+      "parent": "Training Toolchain"
+    },
+    {
+      "title": "msmodelslim",
+      "purpose": "Document model compression and quantization from msmodelslim/README.md and msmodelslim/docs/. Explain supported model scenarios, quantization choices, calibration, configuration and CLI workflows, precision/performance trade-offs, and model adaptation guidance where available.",
+      "parent": "Inference Toolchain"
+    },
+    {
+      "title": "msserviceprofiler",
+      "purpose": "Document service-oriented performance tooling from msserviceprofiler/README.md and msserviceprofiler/docs/. Explain collection and instrumentation, request or model-execution analysis, outputs, and service parameter optimization where supported by the included guides.",
+      "parent": "Inference Toolchain"
+    },
+    {
+      "title": "msmodeling",
+      "purpose": "Document performance modeling from msmodeling/README.md and msmodeling/docs/. Explain supported model and serving scenarios, modeling inputs and assumptions, performance prediction, deployment parameter exploration, and interpretation of results. Distinguish documented design proposals from implemented or supported capabilities.",
+      "parent": "Inference Toolchain"
+    },
+    {
+      "title": "mskpp",
+      "purpose": "Document operator performance prediction from mskpp/README.md and mskpp/docs/. Explain supported operator descriptions, prediction inputs, assumptions, usage workflow, and interpretation of predicted performance limits.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msopgen",
+      "purpose": "Document operator project generation from msopgen/README.md and msopgen/docs/. Explain prerequisites, supported generation inputs and commands, generated project structure, and the subsequent development steps documented by the tool.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "mskl",
+      "purpose": "Document kernel invocation and validation from mskl/README.md and mskl/docs/. Explain supported interfaces, prerequisites, kernel launch workflows, inputs and outputs, and how the tool assists operator validation.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "mssanitizer",
+      "purpose": "Document operator anomaly detection from mssanitizer/README.md and mssanitizer/docs/. Explain supported memory, race, initialization, and synchronization checks, invocation workflows, report interpretation, limitations, and troubleshooting.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msdebug",
+      "purpose": "Document Ascend native debugging from msdebug/README.md and msdebug/docs/. Explain installation, prerequisites, supported debugging workflows, variable inspection and execution control, and core-dump analysis where documented. Do not infer capabilities from an absent LLVM source tree.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msopprof",
+      "purpose": "Document operator profiling from msopprof/README.md and msopprof/docs/. Explain supported on-device and simulation collection workflows, metrics and outputs, bottleneck analysis, and documented use of external visualization tools.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msopcom",
+      "purpose": "Document operator-tool common components from msopcom/README.md and msopcom/docs/. Explain supported interception, injection, and common interface capabilities, prerequisites, and relationships with other operator tools only where explicitly documented.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "msoptuner",
+      "purpose": "Document tiling parameter tuning from msoptuner/README.md and msoptuner/docs/. Explain supported operator/template scenarios, search-space configuration, tuning and measurement workflows, and interpretation of results.",
+      "parent": "Operator Development Toolchain"
+    },
+    {
+      "title": "mstx",
+      "purpose": "Document extended instrumentation from mstx/README.md and mstx/docs/. Explain supported markers, ranges, domains, and memory-related APIs, installation and API usage, and documented integration with profiling or anomaly detection tools across relevant scenarios.",
+      "parent": "Operator Development Toolchain"
+    }
+  ]
+}
